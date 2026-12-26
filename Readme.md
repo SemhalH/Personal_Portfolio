@@ -2,7 +2,7 @@
 
 My personal portfolio website. I'm a Software Engineering (AI Stream) student at Addis Ababa University, building full-stack and AI-powered web applications.
 
-##: [Live_Demo](https://personalportfolio-coral-eight.vercel.app/)
+##[Live_Demo](https://personalportfolio-coral-eight.vercel.app/)
 
 ## Features
 
